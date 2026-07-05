@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F1E9DE}
+  ::selection{background:#7E48CB;color:#fff}
+</style>
+</helmet>
+
+<div style="background:#FAF6F0;color:#2B2333;font-family:'Hanken Grotesk',sans-serif;padding:0 0 100px;line-height:1.5;-webkit-font-smoothing:antialiased">
+
+  <!-- ============ COVER ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="display:flex;align-items:center;gap:12px;color:#7E48CB">
+      <svg width="46" height="20" viewBox="0 0 46 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+      <span style="font-family:'Spectral',serif;font-size:22px;font-weight:600;letter-spacing:.3px">Art'Optical</span>
+    </div>
+
+    <div style="margin-top:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;border-bottom:1px solid #E4D8C7;padding-bottom:44px">
+      <div>
+        <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">Système de design</div>
+        <h1 style="font-family:'Spectral',serif;font-weight:400;font-size:76px;line-height:1.02;margin:16px 0 0;letter-spacing:-1px">Identité visuelle<br><em style="color:#7E48CB">de proximité</em></h1>
+        <p style="max-width:520px;margin:22px 0 0;font-size:17px;color:#6E6577">Un langage visuel chaleureux et artisanal pour l'opticienne de confiance à Nancy. Couleurs, typographie et composants pour la refonte du site.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:13px;color:#6E6577;text-align:right">
+        <span>Nancy · Quartier Artem</span>
+        <span>Opticien lunettier · depuis 2022</span>
+        <span style="color:#2B2333;font-weight:600">Version 1.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PALETTE VARIATIONS ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">01 — Palette</div>
+    <h2 style="font-family:'Spectral',serif;font-weight:400;font-size:40px;margin:12px 0 8px">Trois directions à comparer</h2>
+    <p style="max-width:620px;margin:0 0 40px;font-size:16px;color:#6E6577">Le violet #7E48CB reste le socle de l'identité. Chaque variation propose un accent chaleureux différent et une teinte de fond.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+
+      <!-- A -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:26px;box-shadow:0 1px 0 rgba(43,35,51,.03)">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+          <span style="font-family:'Spectral',serif;font-size:20px">Violet &amp; Crème</span>
+          <span style="font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#7E48CB;background:#EDE4F8;padding:5px 10px;border-radius:999px">Recommandée</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+          <div style="height:56px;border-radius:10px;background:#7E48CB"></div>
+          <div style="height:56px;border-radius:10px;background:#4E2A85"></div>
+          <div style="height:56px;border-radius:10px;background:#E0A43B"></div>
+          <div style="height:56px;border-radius:10px;background:#EFE6D8"></div>
+          <div style="height:56px;border-radius:10px;background:#FAF6F0;border:1px solid #ECE2D3"></div>
+        </div>
+        <p style="margin:18px 0 0;font-size:14px;color:#6E6577">Ambre doré en accent, fonds crème. Lumineux, accueillant, artisanal.</p>
+      </div>
+
+      <!-- B -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:26px">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+          <span style="font-family:'Spectral',serif;font-size:20px">Violet &amp; Terracotta</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+          <div style="height:56px;border-radius:10px;background:#7E48CB"></div>
+          <div style="height:56px;border-radius:10px;background:#3E2258"></div>
+          <div style="height:56px;border-radius:10px;background:#C96A45"></div>
+          <div style="height:56px;border-radius:10px;background:#E7DCCE"></div>
+          <div style="height:56px;border-radius:10px;background:#F7F1EA;border:1px solid #ECE2D3"></div>
+        </div>
+        <p style="margin:18px 0 0;font-size:14px;color:#6E6577">Terre cuite plus terrienne, prune profond. Caractère, chaleur, ancrage local.</p>
+      </div>
+
+      <!-- C -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:26px">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+          <span style="font-family:'Spectral',serif;font-size:20px">Lavande douce</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+          <div style="height:56px;border-radius:10px;background:#8E63D6"></div>
+          <div style="height:56px;border-radius:10px;background:#EADCF7"></div>
+          <div style="height:56px;border-radius:10px;background:#7FA38A"></div>
+          <div style="height:56px;border-radius:10px;background:#F1EAFA"></div>
+          <div style="height:56px;border-radius:10px;background:#FCFAF7;border:1px solid #ECE2D3"></div>
+        </div>
+        <p style="margin:18px 0 0;font-size:14px;color:#6E6577">Violet adouci, vert sauge en secondaire. Frais, apaisant, contemporain.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ COLOR TOKENS (A) ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">02 — Jetons couleur</div>
+    <h2 style="font-family:'Spectral',serif;font-weight:400;font-size:40px;margin:12px 0 8px">Palette recommandée</h2>
+    <p style="max-width:620px;margin:0 0 40px;font-size:16px;color:#6E6577">Violet &amp; Crème, déclinée en teintes utilisables pour le web.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#7E48CB"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Violet — Primaire</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#7E48CB</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#4E2A85"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Violet foncé</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#4E2A85</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#EDE4F8"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Violet clair</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#EDE4F8</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#E0A43B"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Ambre — Accent</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#E0A43B</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#2B2333"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Encre — Texte</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#2B2333</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#6E6577"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Gris chaud</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#6E6577</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#EFE6D8"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Sable</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#EFE6D8</div></sc-if></div>
+      </div>
+      <div style="border-radius:16px;overflow:hidden;border:1px solid #ECE2D3;background:#fff">
+        <div style="height:120px;background:#FAF6F0;border-bottom:1px solid #ECE2D3"></div>
+        <div style="padding:14px 16px"><div style="font-weight:600;font-size:15px">Crème — Fond</div><sc-if value="{{ showHex }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#6E6577;font-variant-numeric:tabular-nums">#FAF6F0</div></sc-if></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TYPOGRAPHY ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">03 — Typographie</div>
+    <h2 style="font-family:'Spectral',serif;font-weight:400;font-size:40px;margin:12px 0 40px">Deux voix complémentaires</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:34px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #F0E7D8;padding-bottom:18px;margin-bottom:22px">
+          <span style="font-family:'Spectral',serif;font-size:26px">Spectral</span>
+          <span style="font-size:13px;color:#6E6577">Titres · éditorial</span>
+        </div>
+        <div style="font-family:'Spectral',serif;font-size:52px;line-height:1;letter-spacing:-.5px">Aa</div>
+        <p style="font-family:'Spectral',serif;font-size:20px;margin:18px 0 0;line-height:1.35">Un regard net<br>sur votre monde.</p>
+        <div style="font-size:13px;color:#6E6577;margin-top:20px;letter-spacing:.3px">Regular · Medium · Semibold · Italic</div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:34px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #F0E7D8;padding-bottom:18px;margin-bottom:22px">
+          <span style="font-family:'Hanken Grotesk',sans-serif;font-size:26px;font-weight:600">Hanken Grotesk</span>
+          <span style="font-size:13px;color:#6E6577">Corps · interface</span>
+        </div>
+        <div style="font-size:52px;font-weight:600;line-height:1;letter-spacing:-.5px">Aa</div>
+        <p style="font-size:16px;margin:18px 0 0;color:#3A3340;line-height:1.6">Distributeur des verres Essilor, plus de 700 modèles de montures pour toute la famille, dans une ambiance de proximité.</p>
+        <div style="font-size:13px;color:#6E6577;margin-top:20px;letter-spacing:.3px">Regular · Medium · Semibold · Bold</div>
+      </div>
+    </div>
+
+    <!-- type scale -->
+    <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:14px 34px;margin-top:22px">
+      <div style="display:flex;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid #F4ECDF"><span style="width:120px;font-size:12px;color:#6E6577;letter-spacing:1px">DISPLAY / 76</span><span style="font-family:'Spectral',serif;font-size:44px">Opticienne de confiance</span></div>
+      <div style="display:flex;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid #F4ECDF"><span style="width:120px;font-size:12px;color:#6E6577;letter-spacing:1px">TITRE / 40</span><span style="font-family:'Spectral',serif;font-size:32px">Nos collections</span></div>
+      <div style="display:flex;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid #F4ECDF"><span style="width:120px;font-size:12px;color:#6E6577;letter-spacing:1px">SOUS-TITRE / 22</span><span style="font-weight:600;font-size:22px">Contrôle de vision sur rendez-vous</span></div>
+      <div style="display:flex;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid #F4ECDF"><span style="width:120px;font-size:12px;color:#6E6577;letter-spacing:1px">CORPS / 16</span><span style="font-size:16px;color:#3A3340">Trouvez la paire idéale, adaptée à tous les styles et budgets.</span></div>
+      <div style="display:flex;align-items:baseline;gap:20px;padding:16px 0"><span style="width:120px;font-size:12px;color:#6E6577;letter-spacing:1px">LÉGENDE / 13</span><span style="font-size:13px;color:#6E6577;text-transform:uppercase;letter-spacing:1.5px">Essilor · Réseau Expert</span></div>
+    </div>
+  </div>
+
+  <!-- ============ COMPONENTS ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">04 — Composants</div>
+    <h2 style="font-family:'Spectral',serif;font-weight:400;font-size:40px;margin:12px 0 40px">Blocs de construction</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">
+
+      <!-- buttons -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:30px">
+        <div style="font-size:13px;color:#6E6577;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px">Boutons</div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+          <button style="font-family:inherit;font-size:15px;font-weight:600;color:#fff;background:#7E48CB;border:none;padding:13px 24px;border-radius:10px;cursor:pointer" style-hover="background:#6C39B6">Prendre rendez-vous</button>
+          <button style="font-family:inherit;font-size:15px;font-weight:600;color:#7E48CB;background:transparent;border:1.5px solid #7E48CB;padding:11.5px 22px;border-radius:10px;cursor:pointer" style-hover="background:#EDE4F8">Nos montures</button>
+          <button style="font-family:inherit;font-size:15px;font-weight:600;color:#2B2333;background:transparent;border:none;padding:13px 8px;border-radius:10px;cursor:pointer;text-decoration:underline;text-underline-offset:4px" style-hover="color:#7E48CB">En savoir plus</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px">
+          <button style="font-family:inherit;font-size:15px;font-weight:600;color:#2B2333;background:{{ accent }};border:none;padding:13px 24px;border-radius:10px;cursor:pointer">Promotion en cours</button>
+          <button style="font-family:inherit;font-size:15px;font-weight:600;color:#B0A9B8;background:#F0ECE4;border:none;padding:13px 24px;border-radius:10px;cursor:not-allowed">Indisponible</button>
+        </div>
+      </div>
+
+      <!-- badges -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:30px">
+        <div style="font-size:13px;color:#6E6577;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px">Badges &amp; étiquettes</div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;color:#7E48CB;background:#EDE4F8;padding:6px 13px;border-radius:999px">Nouveauté</span>
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;color:#fff;background:#7E48CB;padding:6px 13px;border-radius:999px">Essilor</span>
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;color:{{ accent }};background:transparent;border:1.5px solid {{ accent }};padding:5px 12px;border-radius:999px">★ Coup de cœur</span>
+          <span style="font-size:12px;font-weight:700;letter-spacing:.5px;color:#4E2A85;background:#E7DCCE;padding:6px 13px;border-radius:999px">Anti-lumière bleue</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px">
+          <span style="display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#3A3340;background:#FAF6F0;border:1px solid #ECE2D3;padding:8px 14px;border-radius:999px"><span style="width:8px;height:8px;border-radius:999px;background:{{ accent }}"></span>Sur rendez-vous</span>
+          <span style="display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#3A3340;background:#FAF6F0;border:1px solid #ECE2D3;padding:8px 14px;border-radius:999px"><span style="width:8px;height:8px;border-radius:999px;background:#7FA38A"></span>Ouvert aujourd'hui</span>
+        </div>
+      </div>
+
+      <!-- inputs -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:30px">
+        <div style="font-size:13px;color:#6E6577;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px">Champs de formulaire</div>
+        <label style="display:block;font-size:13px;font-weight:600;color:#3A3340;margin-bottom:7px">Nom complet</label>
+        <input value="Magalie Louviot" style="font-family:inherit;width:100%;font-size:15px;color:#2B2333;background:#FAF6F0;border:1.5px solid #E4D8C7;padding:12px 14px;border-radius:10px;outline:none" style-focus="border-color:#7E48CB;background:#fff">
+        <label style="display:block;font-size:13px;font-weight:600;color:#3A3340;margin:18px 0 7px">Motif de la visite</label>
+        <div style="position:relative">
+          <input placeholder="Contrôle de vision, choix de monture…" style="font-family:inherit;width:100%;font-size:15px;color:#2B2333;background:#FAF6F0;border:1.5px solid #E4D8C7;padding:12px 14px;border-radius:10px;outline:none" style-focus="border-color:#7E48CB;background:#fff">
+        </div>
+        <div style="font-size:12px;color:#6E6577;margin-top:8px">Nous vous répondons sous 24 h ouvrées.</div>
+      </div>
+
+      <!-- alert / info -->
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;padding:30px">
+        <div style="font-size:13px;color:#6E6577;letter-spacing:1px;text-transform:uppercase;margin-bottom:22px">Encarts d'information</div>
+        <div style="display:flex;gap:14px;background:#EDE4F8;border-radius:12px;padding:16px 18px;margin-bottom:12px">
+          <div style="flex:none;width:34px;height:34px;border-radius:9px;background:#7E48CB;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Spectral',serif;font-size:18px">i</div>
+          <div><div style="font-weight:600;font-size:15px">Distributeur agréé Essilor</div><div style="font-size:14px;color:#6E6577">Verres et technologies du Réseau Expert.</div></div>
+        </div>
+        <div style="display:flex;gap:14px;background:#FAF3E6;border-radius:12px;padding:16px 18px">
+          <div style="flex:none;width:34px;height:34px;border-radius:9px;background:{{ accent }};display:flex;align-items:center;justify-content:center;color:#2B2333;font-family:'Spectral',serif;font-size:18px">!</div>
+          <div><div style="font-weight:600;font-size:15px">Horaires du lundi</div><div style="font-size:14px;color:#6E6577">Ouvert l'après-midi uniquement, 14 h – 18 h 30.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ APPLIED — HERO ============ -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 40px 0">
+    <div style="font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;color:{{ accent }}">05 — Aperçu appliqué</div>
+    <h2 style="font-family:'Spectral',serif;font-weight:400;font-size:40px;margin:12px 0 40px">Le système en situation</h2>
+
+    <!-- browser-ish frame -->
+    <div style="border-radius:20px;overflow:hidden;border:1px solid #E4D8C7;box-shadow:0 24px 60px -30px rgba(78,42,133,.35)">
+      <div style="background:#F1E9DE;padding:12px 18px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #E4D8C7">
+        <span style="width:11px;height:11px;border-radius:99px;background:#D9CDBB"></span>
+        <span style="width:11px;height:11px;border-radius:99px;background:#D9CDBB"></span>
+        <span style="width:11px;height:11px;border-radius:99px;background:#D9CDBB"></span>
+        <span style="margin-left:14px;font-size:12px;color:#6E6577">art-optical.fr</span>
+      </div>
+
+      <div style="background:#FAF6F0">
+        <!-- nav -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 40px;border-bottom:1px solid #F0E7D8">
+          <div style="display:flex;align-items:center;gap:11px;color:#7E48CB">
+            <svg width="38" height="17" viewBox="0 0 46 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+            <span style="font-family:'Spectral',serif;font-size:20px;font-weight:600;color:#2B2333">Art'Optical</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500;color:#3A3340">
+            <span>Montures</span><span>Verres Essilor</span><span>Contrôle de vision</span><span>Contact</span>
+            <button style="font-family:inherit;font-size:14px;font-weight:600;color:#fff;background:#7E48CB;border:none;padding:10px 18px;border-radius:9px;cursor:pointer">Prendre RDV</button>
+          </div>
+        </div>
+
+        <!-- hero -->
+        <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:48px;padding:56px 40px 60px;align-items:center">
+          <div>
+            <span style="display:inline-block;font-size:12px;font-weight:700;letter-spacing:.5px;color:#7E48CB;background:#EDE4F8;padding:7px 14px;border-radius:999px">700 modèles en boutique · Nancy</span>
+            <h1 style="font-family:'Spectral',serif;font-weight:400;font-size:56px;line-height:1.04;letter-spacing:-.5px;margin:20px 0 0">Votre opticienne de <em style="color:#7E48CB">confiance</em>, tout près de chez vous.</h1>
+            <p style="font-size:17px;color:#6E6577;margin:22px 0 0;max-width:440px">Femme, homme, enfant : un accompagnement de proximité et des verres Essilor de dernière génération.</p>
+            <div style="display:flex;gap:14px;margin-top:32px">
+              <button style="font-family:inherit;font-size:16px;font-weight:600;color:#fff;background:#7E48CB;border:none;padding:15px 28px;border-radius:11px;cursor:pointer">Prendre rendez-vous</button>
+              <button style="font-family:inherit;font-size:16px;font-weight:600;color:#7E48CB;background:transparent;border:1.5px solid #D9C6F0;padding:13.5px 26px;border-radius:11px;cursor:pointer">Découvrir la boutique</button>
+            </div>
+            <div style="display:flex;gap:32px;margin-top:40px">
+              <div><div style="font-family:'Spectral',serif;font-size:30px;color:#4E2A85">700+</div><div style="font-size:13px;color:#6E6577">montures</div></div>
+              <div style="width:1px;background:#E4D8C7"></div>
+              <div><div style="font-family:'Spectral',serif;font-size:30px;color:#4E2A85">Essilor</div><div style="font-size:13px;color:#6E6577">Réseau Expert</div></div>
+              <div style="width:1px;background:#E4D8C7"></div>
+              <div><div style="font-family:'Spectral',serif;font-size:30px;color:#4E2A85">2022</div><div style="font-size:13px;color:#6E6577">à Artem</div></div>
+            </div>
+          </div>
+          <div style="aspect-ratio:4/5;border-radius:20px;background:linear-gradient(150deg,#7E48CB 0%,#4E2A85 100%);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center">
+            <svg width="150" height="66" viewBox="0 0 46 20" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="1.4" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+            <span style="position:absolute;bottom:20px;left:22px;font-size:13px;color:rgba(255,255,255,.75)">Photo boutique / portrait</span>
+            <span style="position:absolute;top:20px;right:20px;font-size:11px;font-weight:700;letter-spacing:.5px;color:#2B2333;background:{{ accent }};padding:6px 12px;border-radius:999px">Sur rendez-vous</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- product cards -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px">
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;overflow:hidden">
+        <div style="aspect-ratio:5/4;background:#F1E9DE;position:relative;display:flex;align-items:center;justify-content:center">
+          <svg width="96" height="42" viewBox="0 0 46 20" fill="none" stroke="#B99AE0" stroke-width="1.5" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+          <span style="position:absolute;top:14px;left:14px;font-size:11px;font-weight:700;letter-spacing:.5px;color:#7E48CB;background:#EDE4F8;padding:5px 11px;border-radius:999px">Nouveauté</span>
+        </div>
+        <div style="padding:20px">
+          <div style="font-size:12px;color:#6E6577;letter-spacing:.5px;text-transform:uppercase">Acétate · Femme</div>
+          <div style="font-family:'Spectral',serif;font-size:21px;margin:5px 0 0">Modèle Émeline</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:16px">
+            <span style="font-weight:700;font-size:18px;color:#4E2A85">149 €</span>
+            <span style="font-size:13px;color:{{ accent }};font-weight:600">★ Coup de cœur</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;overflow:hidden">
+        <div style="aspect-ratio:5/4;background:#F1E9DE;position:relative;display:flex;align-items:center;justify-content:center">
+          <svg width="96" height="42" viewBox="0 0 46 20" fill="none" stroke="#B99AE0" stroke-width="1.5" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+        </div>
+        <div style="padding:20px">
+          <div style="font-size:12px;color:#6E6577;letter-spacing:.5px;text-transform:uppercase">Métal · Homme</div>
+          <div style="font-family:'Spectral',serif;font-size:21px;margin:5px 0 0">Modèle Aubin</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:16px">
+            <span style="font-weight:700;font-size:18px;color:#4E2A85">129 €</span>
+            <span style="font-size:12px;font-weight:700;color:#fff;background:#7E48CB;padding:5px 11px;border-radius:999px">Essilor</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #ECE2D3;border-radius:18px;overflow:hidden">
+        <div style="aspect-ratio:5/4;background:#F1E9DE;position:relative;display:flex;align-items:center;justify-content:center">
+          <svg width="96" height="42" viewBox="0 0 46 20" fill="none" stroke="#B99AE0" stroke-width="1.5" stroke-linecap="round"><circle cx="10" cy="11" r="7.5"/><circle cx="36" cy="11" r="7.5"/><path d="M17.5 10h11"/><path d="M2.5 8 1 5.5"/><path d="M43.5 8 45 5.5"/></svg>
+          <span style="position:absolute;top:14px;left:14px;font-size:11px;font-weight:700;letter-spacing:.5px;color:#2B2333;background:{{ accent }};padding:5px 11px;border-radius:999px">Promo</span>
+        </div>
+        <div style="padding:20px">
+          <div style="font-size:12px;color:#6E6577;letter-spacing:.5px;text-transform:uppercase">Enfant · Souple</div>
+          <div style="font-family:'Spectral',serif;font-size:21px;margin:5px 0 0">Modèle Lino</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:16px">
+            <span style="display:flex;align-items:baseline;gap:8px"><span style="font-weight:700;font-size:18px;color:#4E2A85">79 €</span><span style="font-size:13px;color:#6E6577;text-decoration:line-through">99 €</span></span>
+            <span style="font-size:13px;color:#7FA38A;font-weight:600">En stock</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer strip -->
+  <div style="max-width:1120px;margin:64px auto 0;padding:0 40px">
+    <div style="border-top:1px solid #E4D8C7;padding-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;font-size:13px;color:#6E6577">
+      <span>Art'Optical — Design System · 199 avenue du Général Leclerc, 54000 Nancy</span>
+      <span style="color:#7E48CB;font-weight:600">03.83.40.15.71</span>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;$preview&quot;: { &quot;width&quot;: 1200, &quot;height&quot;: 900 },
+  &quot;accent&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#E0A43B&quot;, &quot;options&quot;: [&quot;#E0A43B&quot;, &quot;#C96A45&quot;, &quot;#7FA38A&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Thème&quot; },
+  &quot;showHex&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Thème&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#E0A43B',
+      showHex: this.props.showHex ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>
